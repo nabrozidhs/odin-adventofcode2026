@@ -2,9 +2,11 @@ package main
 
 import "core:fmt"
 import "core:os"
+import "core:strings"
 
 DAYS := [?]proc(input: string){
     day01,
+    day02,
 }
 
 main :: proc() {
@@ -16,6 +18,8 @@ main :: proc() {
             os.print_error(os.stderr, err, fmt.tprintf("failed to read %s", path))
             os.exit(1)
         }
-        day(string(input))
+        fmt.printf("Day %02d\n", i + 1)
+        day(strings.trim_space(string(input)))
+        fmt.printf("\n")
     }
 }

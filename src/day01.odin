@@ -43,8 +43,8 @@ day01_part2 :: proc(input: string) -> u64 {
 }
 
 day01 :: proc(input: string) {
-    fmt.printf("Day01 part 1: %d\n", day01_part1(input))
-    fmt.printf("Day01 part 2: %d\n", day01_part2(input))
+    fmt.printf("\tpart 1: %d\n", day01_part1(input))
+    fmt.printf("\tpart 2: %d\n", day01_part2(input))
 }
 
 DAY01_TEST_INPUT :: `57
