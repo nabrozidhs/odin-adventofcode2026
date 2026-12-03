@@ -7,6 +7,7 @@ import "core:strings"
 DAYS := [?]proc(input: string){
     day01,
     day02,
+    day03,
 }
 
 main :: proc() {
