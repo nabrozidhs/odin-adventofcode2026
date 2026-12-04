@@ -72,14 +72,14 @@ day03 :: proc(input: string) {
 }
 
 @(test)
-day03_part01_test :: proc(t: ^testing.T) {
+day03_part1_test :: proc(t: ^testing.T) {
     testing.expect_value(t, day03_part1("#...#\n.....\n.....\n.....\n#...#"), 1)
     testing.expect_value(t, day03_part1(".#..#\n.....\n.....\n.#..#\n....."), 1)
     testing.expect_value(t, day03_part1("#####\n#####\n#####\n#####\n#####"), 30)
 }
 
 @(test)
-day03_part02_test :: proc(t: ^testing.T) {
+day03_part2_test :: proc(t: ^testing.T) {
     testing.expect_value(t, day03_part2("#...#\n.....\n.....\n.....\n#...#"), 1)
     testing.expect_value(t, day03_part2(".#...\n....#\n.....\n#....\n...#."), 1)
     testing.expect_value(t, day03_part2("#..#..#\n.......\n.......\n#..#..#\n.......\n.......\n#..#..#"), 6)

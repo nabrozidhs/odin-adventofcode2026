@@ -18,7 +18,6 @@ day01_common :: proc(input: string, sort_proc: proc (lhs, rhs: slice.Map_Entry(u
         }
         count[parsed] += 1
     }
-
     frequencies, freq_err := slice.map_entries(count, allocator = context.temp_allocator)
     if freq_err != nil {
         os.print_error(os.stderr, freq_err, "could not create frequencies")
@@ -70,13 +69,13 @@ DAY01_TEST_INPUT :: `57
 76`
 
 @(test)
-day01_part01_test :: proc(t: ^testing.T) {
+day01_part1_test :: proc(t: ^testing.T) {
     result := day01_part1(DAY01_TEST_INPUT)
     testing.expect_value(t, result, 186276)
 }
 
 @(test)
-day01_part02_test :: proc(t: ^testing.T) {
+day01_part2_test :: proc(t: ^testing.T) {
     result := day01_part2(DAY01_TEST_INPUT)
     testing.expect_value(t, result, 193050)
 }

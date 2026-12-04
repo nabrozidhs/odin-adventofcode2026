@@ -49,7 +49,7 @@ day02 :: proc(input: string) {
 }
 
 @(test)
-day02_part01_test :: proc(t: ^testing.T) {
+day02_part1_test :: proc(t: ^testing.T) {
     testing.expect_value(t, day02_part1("obbvb"), 16)
     testing.expect_value(t, day02_part1("roygbv"), 11)
     testing.expect_value(t, day02_part1("vbgyor"), 30)
@@ -57,7 +57,7 @@ day02_part01_test :: proc(t: ^testing.T) {
 }
 
 @(test)
-day02_part02_test :: proc(t: ^testing.T) {
+day02_part2_test :: proc(t: ^testing.T) {
     testing.expect_value(t, day02_part2("rybryb"), 32)
     testing.expect_value(t, day02_part2("vrvbvg"), 33)
     testing.expect_value(t, day02_part2("groovyyoyo"), 55)
